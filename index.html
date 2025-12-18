@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>kkklaha — Разработка сайтов</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+</head>
+<body>
+
+<header class="header" id="home">
+  <div class="container">
+    <div class="logo">kkklaha</div>
+    <nav class="main-nav">
+      <ul id="navMenu">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li class="dropdown">
+          <a href="#services">Услуги ▼</a>
+          <div class="dropdown-content">
+            <a href="#web-dev">Веб-разработка</a>
+            <a href="#ui-ux">UI/UX Дизайн</a>
+            <a href="#support">Поддержка</a>
+          </div>
+        </li>
+        <li><a href="#testimonials">Отзывы</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-toggle" id="mobileToggle">☰</div>
+  </div>
+</header>
+  <section class="hero">
+    <div class="container">
+      <h1>Разрабатываю сайты, которые работают.</h1>
+      <p>Я — kkklaha. Один человек. Много опыта. Никаких бюрократий. Только результат.</p>
+      <a href="#contact" class="btn-primary">Начать проект</a>
+    </div>
+    <div class="hero-bg">
+      <img src="dark-knight.jpg" alt="Dark Knight" class="hero-image">
+    </div>
+  </section>
+  <section class="section" id="about">
+    <div class="container">
+      <h2>Обо мне</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Меня зовут kkklaha. Начинал с простых лендингов, теперь создаю сложные системы — от интернет-магазинов до CRM и SaaS-платформ.</p>
+          <p>Не люблю шаблоны. Каждый проект — уникальный. Я не просто пишу код — я решаю бизнес-задачи клиента.</p>
+          <p>Работаю один — без команды. Это значит: вы общаетесь со мной напрямую, без посредников. Быстро, честно, без лишних слов.</p>
+        </div>
+        <div class="about-image">
+          <img src="bat-wing-1.jpg" alt="Bat Wing" class="bat-wing">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-dark" id="services">
+    <div class="container">
+      <h2>Мои услуги</h2>
+      <div class="services-grid">
+        <div class="service-card" id="web-dev">
+          <h3> Веб-разработка</h3>
+          <p>Сайты, лендинги, интернет-магазины, админки, API. На React, Vue, Next.js, Django, Node.js.</p>
+        </div>
+        <div class="service-card" id="ui-ux">
+          <h3> UI/UX Дизайн</h3>
+          <p>Интерфейсы, прототипы, дизайн-системы. Фокус на удобстве и конверсии.</p>
+        </div>
+        <div class="service-card" id="support">
+          <h3> Поддержка & Апгрейды</h3>
+          <p>Обновления, исправление багов, масштабирование. Ваш сайт всегда в порядке.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="testimonials">
+    <div class="container">
+      <h2>Что говорят клиенты</h2>
+      <div class="slider-wrapper">
+        <div class="slider" id="testimonialsSlider">
+          <div>
+            <div class="slide-card">
+              <p>«kkklaha — это не просто разработчик, а партнер. Он понял нашу задачу с первого разговора, предложил оптимальное решение и реализовал его за 3 недели вместо запланированных 6. Результат превзошел все ожидания — конверсия выросла на 40%.»</p>
+              <strong>— Анна Петрова, CEO «EcoShop»</strong>
+            </div>
+          </div>
+          <div>
+            <div class="slide-card">
+              <p>«Работать с kkklaha — одно удовольствие. Он не просто делает, что просишь — он предлагает улучшения, которые ты даже не думал запрашивать. Его подход — это смесь технической экспертизы и творческого мышления. Рекомендую всем, кто хочет качественный продукт без лишней болтовни.»</p>
+              <strong>— Дмитрий Соколов, CTO «FinTechPro»</strong>
+            </div>
+          </div>
+          <div>
+            <div class="slide-card">
+              <p>«Я искал разработчика, который сможет взять на себя весь проект — от дизайна до деплоя. kkklaha сделал всё сам, без задержек, без непонятных вопросов. Его код чистый, документированный, легко поддерживается. Планируем сотрудничать и дальше.»</p>
+              <strong>— Елена Васильева, Founder «MediApp»</strong>
+            </div>
+          </div>
+          <div>
+            <div class="slide-card">
+              <p>«Мы обратились к kkklaha с проблемой — старый сайт тормозил и не конвертировал. Он не только переписал его с нуля, но и внедрил аналитику, A/B тесты и систему обратной связи. Теперь у нас есть инструмент, а не просто витрина.»</p>
+              <strong>— Артем Морозов, Marketing Director «TechGuru»</strong>
+            </div>
+          </div>
+          <div>
+            <div class="slide-card">
+              <p>«Настоящий профессионал. Не обещает «все за 3 дня», а говорит честно — сколько нужно времени, денег и усилий. Его работа — это результат, а не процесс. Если вам нужен надежный человек, который возьмет ответственность — выбирайте kkklaha.»</p>
+              <strong>— Сергей Лебедев, Product Owner «GameHub»</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-darker" id="contact">
+    <div class="container">
+      <h2 class="text-center">Готовы начать?</h2>
+      <div class="form-container">
+        <form id="contactForm" action="https://formcarry.com/s/da7g4RAoKGe" method="POST">
+          <div class="form-group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="project">Описание проекта</label>
+            <textarea id="project" name="project" placeholder="Расскажите, что вам нужно..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="budget">Бюджет (опционально)</label>
+            <select id="budget" name="budget">
+              <option value="">— Не указан —</option>
+              <option value="up_to_1000">$0–$1000</option>
+              <option value="1000_3000">$1000–$3000</option>
+              <option value="3000_10000">$3000–$10000</option>
+              <option value="over_10000">>$10000</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary">Отправить запрос</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      &copy; 2025 kkklaha. Все права защищены. | <a href="#home">Вверх</a>
+    </div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
